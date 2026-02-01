@@ -40,7 +40,7 @@ const loginHandler = ()=> {
                     <p className='fb-link'>Log in with Facebook</p>
                 </div>
                 <div className="forgot-password">
-                    <p className='forgot-password-link'>Forgot password?</p>
+                    <p className='forgot-password-link'>Forgotten your password?</p>
                 </div>
             </div>
             <div className='box-2'>
@@ -57,4 +57,4 @@ const loginHandler = ()=> {
     )
 }
 
-export default Login
+export default Login;
